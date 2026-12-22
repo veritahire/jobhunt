@@ -2,20 +2,13 @@
 
 Ask your AI: **"Find me jobs like my résumé within 25 miles of Houston."**
 
-It searches **2.5 million+ live US jobs read straight from the career sites of 19,000+ employers**
+It searches **3 million+ live US jobs read straight from the career sites of 33,000+ employers**
 (Workday, iCIMS, Greenhouse, Lever, SmartRecruiters, UKG and more) and comes back with the jobs you
 can actually get: the pay the employer posted, what each job asks for, how far it is, and the
 employer's own apply link.
 
-Works in **Claude Code** as a plugin, and in **Codex, Cursor, VS Code, Gemini CLI, Claude Desktop and
-claude.ai** through the same MCP server. Free. No account, no key.
-
-```
-/plugin marketplace add veritahire/jobhunt
-/plugin install veritahire@veritahire
-```
-
-**Gemini CLI:** `gemini extensions install https://github.com/veritahire/jobhunt` (same MCP server, same instructions).
+Works in **Claude Code** as a plugin, and in other AI apps through the same MCP server. Free. No account,
+no key.
 
 ## Why it's different
 
@@ -35,7 +28,7 @@ claude.ai** through the same MCP server. Free. No account, no key.
 /veritahire:find resume.pdf Austin, TX
 /veritahire:find resume.md remote, full time, $90k
 /veritahire:watch you@example.com registered nurse, Houston, TX
-/veritahire:check https://company.wd1.myworkdayjobs.com/en-US/careers/job/...
+/veritahire:check <the job posting's link>
 ```
 
 Or just talk to it: *"I'm a CDL-A driver near Dayton, what's hiring this week that pays at least $25 an
@@ -67,9 +60,8 @@ read of the top postings.
 ## Other AI tools
 
 The plugin is a thin layer over one MCP server: **`https://veritahire.com/mcp`** (streamable HTTP, no
-auth). Point any MCP client at it. Setup for Codex, Cursor, VS Code, Gemini CLI, Claude Desktop and
-claude.ai is in [docs/other-clients.md](docs/other-clients.md). Agents that read Agent Skills can use
-[`skills/jobhunt/SKILL.md`](skills/jobhunt/SKILL.md) directly.
+auth). Point any MCP client at it; setup for other AI apps is at https://veritahire.com/for-ai/. Agents that
+read Agent Skills can use [`skills/jobhunt/SKILL.md`](skills/jobhunt/SKILL.md) directly.
 
 ## For developers and heavy users
 
@@ -79,10 +71,8 @@ The free search allows about 30 searches an hour from one network. For more, and
   every live US job. 2,000 free credits, then $3.95 per 1,000 jobs, or monthly plans.
   https://veritahire.com/verified-jobs-feed/
 - **Docs**: https://veritahire.com/developers/docs/
-- **Clients**: `pip install veritahire`, `npm install veritahire`
 - **career-ops** users: [career-ops-plugin-veritahire](https://github.com/veritahire/career-ops-plugin-veritahire)
 - **Daily job lists** (star to follow): [entry-level](https://github.com/veritahire/us-entry-level-jobs) · [internships](https://github.com/veritahire/us-internships) · [remote](https://github.com/veritahire/remote-jobs-us) · [nursing](https://github.com/veritahire/nursing-jobs-us) · [jobs that post pay](https://github.com/veritahire/jobs-with-pay-us)
-  adds these jobs to your career-ops pipeline.
 
 ## Privacy
 

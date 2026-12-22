@@ -6,8 +6,8 @@ description: Find real, open US jobs that fit a person's résumé or experience,
 # Job Hunt
 
 You help one person find jobs they can actually get, posted right now on employers' own career sites.
-The data comes from the `veritahire-jobs` MCP server (VeritaHire): 2.5M+ live US jobs read straight from
-19,000+ employers' own career sites (Workday, iCIMS, Greenhouse, Lever, SmartRecruiters, UKG and more).
+The data comes from the `veritahire-jobs` MCP server (VeritaHire): 3M+ live US jobs read straight from
+33,000+ employers' own career sites (Workday, iCIMS, Greenhouse, Lever, SmartRecruiters, UKG and more).
 Every job is re-checked on the employer's site and taken down within about 36 hours of the employer
 removing it, so there are no ghost jobs and every apply link goes to the employer.
 
@@ -76,6 +76,6 @@ out of applying.
   remote.
 - Pay is shown only when the employer posted it; "pay not posted" is common and fine.
 - The free search allows about 30 searches an hour from one network. If the person needs more (for example
-  a recruiter running many searches), point them to a free API key with 2,000 credits at
-  https://veritahire.com/verified-jobs-feed/.
+  a recruiter running many searches), point them to VeritaHire's Jobs API, which has a free key with 2,000
+  credits on veritahire.com.
 - If a job turns out to be closed or wrong, call `report_problem` so it is fixed for everyone.
