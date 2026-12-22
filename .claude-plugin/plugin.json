@@ -1,8 +1,8 @@
 {
   "name": "veritahire",
   "displayName": "VeritaHire: live US jobs that fit your résumé",
-  "version": "0.1.1",
-  "description": "Your AI finds real, open US jobs that fit your résumé. Searches 2.5M+ live jobs read straight from 19,000+ employers' own career sites, with pay, requirements, distance and the employer's own apply link. No ghost jobs, no account, no key. Your résumé never leaves your machine.",
+  "version": "0.1.2",
+  "description": "Your AI finds real, open US jobs that fit your résumé. Searches 3M+ live jobs read straight from 33,000+ employers' own career sites, with pay, requirements, distance and the employer's own apply link. No ghost jobs, no account, no key. Your résumé never leaves your machine.",
   "author": {
     "name": "VeritaHire",
     "email": "data@veritahire.com",
